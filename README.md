@@ -1,9 +1,5 @@
 # Hand Detection, Segmentation, Pose & Tracking
 
-**SmartWork AI** · Department of Computer Science, Information Technology University (ITU)
-
-**Demo video:** [smartwork-ai-demo.mp4 on Google Drive](https://drive.google.com/file/d/1cL9l7cgg4S-F-Kt_BO7z7VUzywEgKRdb/view?usp=sharing)
-
 Real-time hand analysis from a webcam. OpenCV handles the camera, frames and drawing;
 the models handle finding hands and understanding them.
 
